@@ -8,6 +8,7 @@
   "functions": {
     "api/mondial-relay/point-auto.js": { "maxDuration": 60 },
     "api/mondial-relay/order-point.js": { "maxDuration": 30 },
-    "api/webhooks/mr-order-created.js": { "maxDuration": 30 }
+    "api/webhooks/mr-order-created.js": { "maxDuration": 30 },
+    "api/sav/refund.js": { "maxDuration": 60 }
   }
 }

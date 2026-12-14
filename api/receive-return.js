@@ -174,7 +174,8 @@ const LABEL_FEE = 5.9;
 function computeRefund(expected, received, order) {
   const prices = new Map();
   (order?.lineItems?.nodes || []).forEach((l) =>
-    prices.set(l.id, Number(l.discountedUnitPriceSet?.shopMoney?.amount || 0))
+    // Prix réellement payé : les codes promo sur la commande sont déduits (14/12).
+    prices.set(l.id, Number((l.discountedUnitPriceAfterAllDiscountsSet || l.discountedUnitPriceSet)?.shopMoney?.amount || 0))
   );
 
   const refunded = (received || []).filter((i) => i.action === 'REFUND');

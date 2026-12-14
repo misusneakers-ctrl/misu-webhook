@@ -5,6 +5,6 @@
   "type": "module",
   "description": "API webhook pour le Portail Client MISÜ (suivi de commande + retours)",
   "scripts": {
-    "test": "node scripts/test-mondial-relay.js && node scripts/test-mr-point-auto.js"
+    "test": "node scripts/test-mondial-relay.js && node scripts/test-mr-point-auto.js && node scripts/test-sav-refund.js"
   }
 }
